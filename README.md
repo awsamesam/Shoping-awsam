@@ -63,7 +63,7 @@ The project provides a simple shopping experience where users can browse product
 ### 📱 Product Details
 
 
-![Product Details](./public/Product.png)
+![Product Details](./public/Product1.png)
 
 ---
 
