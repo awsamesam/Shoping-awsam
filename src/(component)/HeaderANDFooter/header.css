@@ -1,0 +1,145 @@
+/* header */
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 15vh;
+    margin-top: 15px;
+     gap: 20px;
+}
+.header .left h1{
+    color: rgb(0, 0, 0);
+    text-transform: uppercase;
+    font-size: 35px;
+}
+.header .right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.header .right .list{
+    display: flex;
+    gap: 10px;
+}
+.header .right .list h3{
+    color: var( --p_color);
+    text-transform: capitalize;
+  transition: ease-in-out 0.3s;
+
+}
+.header .right .list h3:hover{
+    color: rgb(0, 0, 0);
+}
+.header .right button{
+color: black;
+background-color: rgb(24, 204, 24);
+text-transform: uppercase;
+  border-radius: 10px;
+  width: 100px;
+  height: 40px;
+  cursor: pointer;
+  transition: ease-in-out 0.3s;
+}
+.header .right button:hover{
+    color: rgb(24, 204, 24);
+background-color: black;
+}
+/*============= header ============*/
+/* footer */
+.footer {
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 0 10px;
+  flex-wrap: wrap; 
+  gap: 15px;
+}
+
+.footer .right {
+  display: flex;
+  gap: 15px;
+}
+
+.footer .right .icon {
+  font-size: 35px;
+  color: white;
+  padding: 7px;
+  border-radius: 50%;
+  transition: ease-in-out 0.3s;
+}
+.footer .right .icon:hover{
+    transform: translateY(-10px);
+  cursor: pointer;
+}
+.icon-FaFacebookF {
+  background: #1877f2;
+ 
+}
+.icon-FaFacebookF:hover{
+  background: #0061e0;
+}
+
+.icon-FaInstagram {
+  background: #e4405f;
+}
+.icon-FaInstagram:hover {
+  background: #ff0130;
+}
+
+.icon-FaTelegramPlane {
+  background: #0088cc;
+}
+.icon-FaTelegramPlane:hover {
+  background: #004f77;
+}
+
+.icon-CiTwitter {
+  background: #1da1f2;
+}
+.icon-CiTwitter:hover {
+  background: #0088dc;
+}
+
+.icon-CiYoutube {
+  background: #ff0000;
+}
+.icon-CiYoutube:hover {
+  background: #9f0000;
+  
+}
+@media(max-width:768px){
+
+.header{
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header .left h1{
+    font-size: 30px;
+}
+
+
+.header .right{
+    flex-direction: column;
+    width: 100%;
+}
+
+
+.header .right .list{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.header .right button{
+    width: 120px;
+    margin: 10px auto;
+}
+.footer {
+    flex-direction: column; /* جعل الحقوق والأيقونات فوق بعضها في الموبايل الصغير */
+    text-align: center;
+  }
+
+}

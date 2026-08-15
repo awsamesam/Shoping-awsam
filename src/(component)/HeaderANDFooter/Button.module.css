@@ -1,0 +1,92 @@
+/* حاوية المفتاح الرئيسية */
+.themeSwitch {
+    position: relative;
+    display: inline-block;
+    width: 80px;
+    height: 40px;
+}
+
+/* إخفاء الـ Checkbox الفعلي */
+.input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* تصميم جسم المفتاح (الخلفية الرمادية) */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #cccccc;
+    transition: 0.4s;
+    border-radius: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+/* تصميم الدائرة البيضاء المتحركة */
+.slider::before {
+    position: absolute;
+    content: "";
+    height: 38px;
+    width: 38px;
+    left: 40px; /* تبدأ من اليمين كالمعتاد */
+    bottom: 2px;
+    background-color: white;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* تصميم الأيقونات */
+.icon {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: #5a6575;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    z-index: 1;
+    transition: 0.3s ease;
+}
+
+/* إخفاء أيقونة الشمس مبدئياً وتخفيف حدة القمر */
+.sunIcon {
+    opacity: 0;
+}
+
+.moonIcon {
+    opacity: 1;
+}
+
+/* ========================================= */
+/* الحركات والتغييرات عند التفعيل (Checked) */
+/* ========================================= */
+
+/* 1. تحريك الدائرة البيضاء إلى اليسار */
+.input:checked + .slider::before {
+    transform: translateX(-38px);
+}
+
+/* 2. إظهار أيقونة الشمس وإخفاء القمر */
+.input:checked + .slider .sunIcon {
+    opacity: 1;
+}
+
+.input:checked + .slider .moonIcon {
+    opacity: 0;
+}
+
+/* تغيير لون الخلفية عند التفعيل */
+.input:checked + .slider {
+    background-color: #dfdfdf;
+}
