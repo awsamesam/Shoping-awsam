@@ -42,7 +42,7 @@ The project provides a simple shopping experience where users can browse product
 ### 🏠 Home - Light Mode
 
 
-![Home Light](./src/public/Home.png)
+![Home Light](./src/assets/Home.png)
 
 ---
 
