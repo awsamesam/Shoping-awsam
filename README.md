@@ -42,28 +42,28 @@ The project provides a simple shopping experience where users can browse product
 ### 🏠 Home - Light Mode
 
 
-![Home Light](./src/assets/Home.png)
+![Home Light](./public/Home.png)
 
 ---
 
 ### 🌙 Home - Dark Mode
 
 
-![Home Dark](./src/public/HomeDark.png)
+![Home Dark](./public/HomeDark.png)
 
 ---
 
 ### 🛍️ Products Page
 
 
-![Products](./src/public/Products.png)
+![Products](./public/Products.png)
 
 ---
 
 ### 📱 Product Details
 
 
-![Product Details](./src/public/Product.png)
+![Product Details](./public/Product.png)
 
 ---
 
